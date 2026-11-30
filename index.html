@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MJR Studio | Personal Video Collection</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="Bootstrap_Files/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar navbar-default">
+        <div class="container">
+
+            <div class="navbar-header">
+                <a class="navbar-brand" href="index.html">
+                    MJR STUDIO.
+                </a>
+            </div>
+
+            <ul class="nav navbar-nav navbar-right">
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <!-- VIDEO LIBRARY -->
+    <section id="videos" class="video-section">
+        <div class="container">
+
+            <div class="video-heading">
+                <h2>Explore Videos</h2>
+                <p>Your personal collection, all in one place.</p>
+            </div>
+
+            <!-- SEARCH BAR -->
+            <div class="video-search">
+                <input
+                    type="text"
+                    id="videoSearch"
+                    placeholder="Search your videos..."
+                >
+            </div>
+
+            <!-- VIDEO CATEGORIES -->
+            <div class="video-categories">
+
+                <button class="category-btn active"
+                    onclick="filterVideos('all', this)">
+                    All
+                </button>
+
+                <button class="category-btn"
+                    onclick="filterVideos('movies', this)">
+                    Movies
+                </button>
+
+                <button class="category-btn"
+                    onclick="filterVideos('animation', this)">
+                    Animation
+                </button>
+
+                <button class="category-btn"
+                    onclick="filterVideos('series', this)">
+                    Series
+                </button>
+
+            </div>
+
+
+            <!-- VIDEO GRID -->
+            <div class="row video-grid">
+
+                <!-- VIDEO 1: YOUNG HEARTS -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="movies">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/Young.Hearts.2024.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Young Hearts (2024)</h3>
+                            <p>Personal video collection</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 2: GRIZZLY AND THE LEMMINGS -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="animation">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/Grizzlyandthelemmin.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Grizzly and the Lemmin</h3>
+                            <p>Animation</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 3: TOM AND JERRY 2 -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="animation">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/Tom and Jerry 2.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Tom and Jerry 2</h3>
+                            <p>Animation</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 4: TOM AND JERRY 1 -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="animation">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/Tom and Jerry1.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Tom and Jerry 1</h3>
+                            <p>Animation</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 5: TOM AND JERRY 3 -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="animation">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/Tom and Jerry3.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Tom and Jerry 3</h3>
+                            <p>Animation</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 6: TOM AND JERRY 4 -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="animation">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/Tom and Jerry4.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Tom and Jerry 4</h3>
+                            <p>Animation</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 7: VIDEOPLAYBACK COPY -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="movies">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/videoplayback (1) - Copy.mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Video Playback 1</h3>
+                            <p>Video collection</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 8: VIDEOPLAYBACK 1 -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="movies">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/videoplayback (1).mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Video Playback 2</h3>
+                            <p>Video collection</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- VIDEO 9: VIDEOPLAYBACK 2 -->
+                <div class="col-sm-6 col-md-4 video-item" data-category="movies">
+                    <div class="video-card">
+
+                        <video controls preload="metadata">
+                            <source src="videos/videoplayback (2).mp4" type="video/mp4">
+                        </video>
+
+                        <div class="video-info">
+                            <h3>Video Playback 3</h3>
+                            <p>Video collection</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <div class="container text-center">
+
+            <h2>About MJR Studio</h2>
+
+            <p>
+                MJR Studio is my personal space for sharing
+                videos, memories, and creative content.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="text-center">
+        <p>© 2026 MJR Studio. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="Bootstrap_Files/js/bootstrap.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
